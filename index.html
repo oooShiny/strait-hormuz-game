@@ -2440,6 +2440,22 @@ const LB_MAX=10;
 // and conditional-closure posture already priced in, so no new mechanic
 // follows and straitClosed stays true. straits.live logs Day 272 of
 // closure.
+// Nov 29 2026: No fresh Brent settle is available over the weekend, so
+// oilPricePerBarrel holds at Friday's (Nov 27) confirmed $95. Abu Dhabi's
+// ADNOC Petroleum Ports Authority confirms a 90-day restriction, irrespective
+// of flag, barring tankers without authorized terminal business from
+// entering or loitering in the waters of five export terminals -- Ruwais,
+// Jebel Dhanna, Das Island, Zirku and Mubarraz -- following the wave of
+// mine/projectile strikes the Joint Maritime Information Center has
+// tallied; it's a UAE terminal-access security measure, not a change to
+// transit through the strait itself, so no new mechanic follows and the
+// arsenal above is unchanged. OPEC+ ministers hold their delayed 2027-quota
+// meeting Sunday, expected to hold Q1 2027 output steady amid
+// Iraq/Kazakhstan capacity disputes the Iran war has clouded -- a
+// production-policy signal, not a strait mechanic, with no outcome
+// confirmed as of writing. No US-Iran deal or confirmed strait reopening is
+// reported, so straitClosed stays true. straits.live logs Day 273 of
+// closure.
 let straitClosed=true,oilPricePerBarrel=95;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -3961,6 +3977,8 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 273 of closure since the Feb 28 declaration; no fresh Brent settle is available over the weekend, so the default cargo price holds at Friday's (Nov 27) confirmed $95 ahead of OPEC+ ministers' delayed Sunday meeting on 2027 quotas, expected to hold Q1 2027 output steady amid Iraq/Kazakhstan capacity disputes the Iran war has clouded", src:"straits.live/Reuters · Nov 28-29", color:"blue"},
+  {text:"Abu Dhabi's ADNOC Petroleum Ports Authority confirms a 90-day restriction, irrespective of flag, barring tankers without authorized terminal business from entering or loitering in the waters of five export terminals — Ruwais, Jebel Dhanna, Das Island, Zirku and Mubarraz — requiring 72-hour advance notice and immediate departure for violators, following the wave of mine/projectile strikes the Joint Maritime Information Center has tallied; it's a UAE terminal-access security measure, not a change to transit through the strait itself, so no new mechanic follows and straitClosed stays true", src:"ADNOC/Splash247 · Nov 24-28", color:"red"},
   {text:"Independent tracker straits.live logs Day 272 of closure since the Feb 28 declaration; Friday's (Nov 27) Brent settle is now confirmed across wire sources at $95.44, down $1.13 (1.2%) and snapping the three-day rally, but still Brent's first weekly gain in November (roughly +3%) as markets head into Sunday's OPEC+ meeting on 2027 quotas — so the default cargo price updates from $97 to the confirmed $95; WTI settled $83.08 (-0.7%)", src:"straits.live/Reuters · Nov 27-28", color:"blue"},
   {text:"CENTCOM confirms US forces disabled the Palau-flagged bulk carrier Pacific Archer in the Gulf of Oman after it departed Iran's Bandar Abbas and attempted to run the naval blockade — crew unharmed after multiple warnings, the sixth vessel disabled since blockade enforcement resumed and the first since Iranian officials publicly vowed last week to break it; the same already-modeled Navy-blockade-disables-runners mechanic as the Belma precedent, so no new mechanic follows and straitClosed stays true", src:"CENTCOM/Maritime Executive · Nov 26-28", color:"red"},
   {text:"Iran's IRGC Navy claims two more tankers — one off Oman's Khasab, one on the \"unauthorized\" eastern route — exploded and caught fire after striking mines, both allegedly running with navigation systems off, and declares the strait \"closed until further notice\"; Iran's Foreign Ministry contradicts the military within hours, telling Tasnim shipping is \"operating normally\" — neither claim is independently confirmed by UKMTO or CENTCOM, and all of it sits within the existing SEVERE-tier mine model and conditional-closure posture already priced in, so no new mechanic follows", src:"IRGC/Tasnim/Gulf News · Nov 27-28", color:"amber"},
