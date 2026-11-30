@@ -2456,6 +2456,25 @@ const LB_MAX=10;
 // confirmed as of writing. No US-Iran deal or confirmed strait reopening is
 // reported, so straitClosed stays true. straits.live logs Day 273 of
 // closure.
+// Nov 30 2026: Monday's Brent settle isn't confirmed across wire sources
+// as of writing (US markets haven't closed), so oilPricePerBarrel holds at
+// Friday's (Nov 27) confirmed $95. CENTCOM's official release confirms US
+// forces destroyed an Iranian unmanned surface vessel (sea drone) in the
+// strait on Nov 29 before it could lay mines -- personnel watched the
+// IRGC launch it, then a US aircraft fired a precision munition -- and
+// CENTCOM says primary transit routes remain clear of sea mines. That's
+// the Navy actively keeping the modeled "safe" primary corridor clear,
+// the same posture already priced in (mines/dhows confined to
+// "unauthorized" routes), so no new mechanic follows. Iran's IRGC
+// separately claims a third tanker struck a mine near Oman's Ghanam
+// Island; neither CENTCOM nor UKMTO has confirmed it, and it sits within
+// the existing SEVERE-tier mine model. JMIC counts 109 strait crossings
+// over the past 72 hours against a ~138/day 2025 baseline -- a partial
+// traffic recovery versus the Nov 22 1-vessel reading, but still well
+// below normal, so the contested-not-settled closure framing holds.
+// Iran's army chief repeats that the strait stays closed until Tehran's
+// conditions are met; no US-Iran deal or confirmed reopening is reported,
+// so straitClosed stays true. straits.live logs Day 274 of closure.
 let straitClosed=true,oilPricePerBarrel=95;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -3977,6 +3996,9 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 274 of closure since the Feb 28 declaration; Monday's Brent settle isn't yet confirmed across wire sources, so the default cargo price holds at Friday's (Nov 27) confirmed $95; JMIC counts 109 strait crossings over the past 72 hours against a roughly 138/day 2025 baseline — a partial recovery from the Nov 22 1-vessel reading but still far below normal, so Washington's \"ships keep moving\" reading and Iran's closure claim remain contested, not settled", src:"straits.live/JMIC · Nov 30", color:"blue"},
+  {text:"CENTCOM's official release confirms US forces destroyed an Iranian unmanned surface vessel attempting to lay sea mines in the strait on Nov 29 — personnel watched the IRGC launch the drone boat before a US aircraft fired a precision munition that destroyed it — and says primary transit routes through the strait remain clear of sea mines; the Navy actively keeping the modeled \"safe\" corridor clear is the same posture already priced in, so no new mechanic follows", src:"CENTCOM · Nov 29-30", color:"red"},
+  {text:"Iran's IRGC Navy claims a third tanker struck a naval mine and caught fire near Oman's Ghanam Island while transiting an \"unauthorized\" route; neither UKMTO nor CENTCOM has confirmed it, and it sits within the existing SEVERE-tier mine model already reflected in spawn rates, so no new mechanic follows; Iran's army chief separately repeats that the strait stays closed until Tehran's conditions are met", src:"IRGC/Tasnim/CNBC · Nov 30", color:"amber"},
   {text:"Independent tracker straits.live logs Day 273 of closure since the Feb 28 declaration; no fresh Brent settle is available over the weekend, so the default cargo price holds at Friday's (Nov 27) confirmed $95 ahead of OPEC+ ministers' delayed Sunday meeting on 2027 quotas, expected to hold Q1 2027 output steady amid Iraq/Kazakhstan capacity disputes the Iran war has clouded", src:"straits.live/Reuters · Nov 28-29", color:"blue"},
   {text:"Abu Dhabi's ADNOC Petroleum Ports Authority confirms a 90-day restriction, irrespective of flag, barring tankers without authorized terminal business from entering or loitering in the waters of five export terminals — Ruwais, Jebel Dhanna, Das Island, Zirku and Mubarraz — requiring 72-hour advance notice and immediate departure for violators, following the wave of mine/projectile strikes the Joint Maritime Information Center has tallied; it's a UAE terminal-access security measure, not a change to transit through the strait itself, so no new mechanic follows and straitClosed stays true", src:"ADNOC/Splash247 · Nov 24-28", color:"red"},
   {text:"Independent tracker straits.live logs Day 272 of closure since the Feb 28 declaration; Friday's (Nov 27) Brent settle is now confirmed across wire sources at $95.44, down $1.13 (1.2%) and snapping the three-day rally, but still Brent's first weekly gain in November (roughly +3%) as markets head into Sunday's OPEC+ meeting on 2027 quotas — so the default cargo price updates from $97 to the confirmed $95; WTI settled $83.08 (-0.7%)", src:"straits.live/Reuters · Nov 27-28", color:"blue"},
