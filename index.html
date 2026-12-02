@@ -2502,7 +2502,24 @@ const LB_MAX=10;
 // meets Tehran's conditions -- the same conditional-reopening posture
 // already modeled -- so no US-Iran deal or confirmed reopening is reported
 // and straitClosed stays true. straits.live logs Day 275 of closure.
-let straitClosed=true,oilPricePerBarrel=96;
+// Dec 2 2026: Tuesday's (Dec 1) Brent settle is confirmed at $94.79 (CNBC),
+// up almost 5% on the session, as Iran's IRGC Navy claims an escalated run
+// of mine strikes -- three tankers Tuesday and two more reported overnight
+// into Wednesday, with fires near Khasab and in the eastern strait -- so
+// the default cargo price adjusts from $96 to the confirmed $95; WTI
+// settled $86.41. Maritime security contacts and at least one mine expert
+// dispute several of the claims as unknown-projectile/drone strikes
+// rather than mines -- the same mines-vs-projectiles ambiguity already
+// captured by the existing model -- and Gulf dispatches add that Iran is
+// also restricting the small tug/support vessels needed to fight fires
+// and tow disabled tankers, a rescue-capacity squeeze that raises the odds
+// a given hit goes unrepaired rather than a new, independently confirmed
+// hull-loss category, so spawn/difficulty/insurance stay unchanged and the
+// closed-strait insurance rate holds at its 15% ceiling. No US-Iran deal
+// or confirmed reopening is reported despite Iran's repeated conditional
+// reopening claims, so straitClosed stays true. straits.live logs Day 276
+// of closure.
+let straitClosed=true,oilPricePerBarrel=95;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
 const SESSION_TOKEN = Math.random().toString(36).slice(2) + Date.now().toString(36);
@@ -4023,6 +4040,8 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Maritime security contacts and at least one mine expert dispute several of the IRGC's Dec 1-2 mine claims as unknown-projectile or drone/missile strikes instead — the same mines-vs-projectiles ambiguity already captured by the existing model — while Gulf dispatches say Iran is also restricting the small tug and support vessels needed to fight fires and tow disabled tankers; a rescue-capacity squeeze, not a new confirmed hull-loss category, so the closed-strait insurance rate holds at its 15% ceiling", src:"UKMTO/gCaptain/Al-Monitor · Dec 1-2", color:"amber"},
+  {text:"Independent tracker straits.live logs Day 276 of closure since the Feb 28 declaration; Tuesday's (Dec 1) Brent settle is confirmed at $94.79, up almost 5% on the session as Iran's IRGC Navy claims an escalated run of mine strikes — three tankers Tuesday and two more reported overnight into Wednesday, with fires near Khasab and in the eastern strait — so the default cargo price adjusts from $96 to the confirmed $95; WTI settled $86.41", src:"straits.live/CNBC · Dec 1-2", color:"blue"},
   {text:"Independent tracker straits.live logs Day 275 of closure since the Feb 28 declaration; Monday's (Nov 30) Brent settle is now confirmed across wire sources at $95.66, up just 22 cents (0.2%) in a thin, directionless session — essentially flat even as November closes as Brent's steepest monthly decline since the pandemic (-18%+) and WTI's worst month since March 2020 (down ~21% to an $82.40 settle) — so the default cargo price ticks up from $95 to the confirmed $96; OPEC+ ministers wrap their delayed Sunday meeting as expected, holding Q1 2027 output steady but punting the full 2027 baseline decision to June 2027 after Iraq/Kazakhstan dispute the capacity-audit math", src:"straits.live/CNBC/Reuters · Dec 1", color:"blue"},
   {text:"Iran's IRGC Navy repeats its mine-strike narrative into Dec 1 and Gulf dispatches note continued attacks on tugs/support vessels assisting damaged ships, while trackers hormuz.now and straits.live keep disagreeing on the start-date day-count and put commercial transits at roughly 6% of the pre-war daily average, with hundreds of tankers queued on both sides of the strait (479 Gulf of Oman side, 132 Gulf side, per hormuz.now); none of it is independently confirmed by UKMTO/CENTCOM beyond what's already logged, and all of it sits within the existing SEVERE-tier mine/projectile model already priced into spawn rates, so no new mechanic follows. FM Araghchi again says the strait could reopen \"within days\" if Washington meets Tehran's conditions — the same conditional-reopening posture already modeled, so straitClosed stays true", src:"IRGC/hormuz.now/Tasnim · Dec 1", color:"amber"},
   {text:"Independent tracker straits.live logs Day 274 of closure since the Feb 28 declaration; Monday's Brent settle isn't yet confirmed across wire sources, so the default cargo price holds at Friday's (Nov 27) confirmed $95; JMIC counts 109 strait crossings over the past 72 hours against a roughly 138/day 2025 baseline — a partial recovery from the Nov 22 1-vessel reading but still far below normal, so Washington's \"ships keep moving\" reading and Iran's closure claim remain contested, not settled", src:"straits.live/JMIC · Nov 30", color:"blue"},
