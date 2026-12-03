@@ -2519,6 +2519,26 @@ const LB_MAX=10;
 // or confirmed reopening is reported despite Iran's repeated conditional
 // reopening claims, so straitClosed stays true. straits.live logs Day 276
 // of closure.
+// Dec 3 2026: Wednesday's (Dec 2) Brent settle is confirmed at $95.33
+// (CNBC/Standard Chartered), up 54 cents (0.6%) as oil extends its rally on
+// mounting attacks on Gulf shipping, so the default cargo price holds at
+// the confirmed $95. UKMTO confirms an LNG tanker -- named by India's
+// shipping ministry as the Liberian-flagged MT Glasgow -- was struck by an
+// unknown projectile while outbound through the strait on Dec 2, crew
+// safe (warning 229-26); that follows Dec 1's drone strike on the
+// outbound crude tanker MT Leader, a second straight day an oil/gas
+// carrier was hit while exiting -- both sit within the existing
+// SEVERE-tier mine/projectile model already priced into spawn rates, so
+// no new mechanic follows. Iran's armed forces chief of staff Gen. Ali
+// Abdollahi separately warns that any strike on Iran's own electricity,
+// gas, or oil-refining sites would draw Iranian strikes on regional
+// energy infrastructure and oil terminals instead of a renewed strait
+// closure -- a conditional threat about widening the war, not a change
+// to strait transit risk itself, so spawn/difficulty/insurance stay
+// unchanged. IRGC mine-strike claims continue into Dec 3, unconfirmed by
+// UKMTO/CENTCOM and within the existing model. No US-Iran deal or
+// confirmed reopening is reported, so straitClosed stays true.
+// straits.live logs Day 277 of closure.
 let straitClosed=true,oilPricePerBarrel=95;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4040,6 +4060,9 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 277 of closure since the Feb 28 declaration; Wednesday's (Dec 2) Brent settle is confirmed at $95.33, up 54 cents (0.6%) as oil extends its rally on mounting attacks on Gulf shipping, so the default cargo price holds at the confirmed $95", src:"straits.live/CNBC · Dec 3", color:"blue"},
+  {text:"Iran's armed forces chief of staff Gen. Ali Abdollahi warns that any strike on Iran's own electricity, gas, or oil-refining sites would draw Iranian strikes on regional energy infrastructure and oil terminals instead of a renewed strait closure — a conditional threat about widening the war, not a change to strait transit risk itself, so spawn/difficulty/insurance stay unchanged", src:"Tehran Times/CNBC · Dec 2-3", color:"red"},
+  {text:"UKMTO confirms the Liberian-flagged LNG tanker MT Glasgow was struck by an unknown projectile while outbound through the strait on Dec 2, the second straight day an oil/gas carrier was hit while exiting after Dec 1's drone strike on the crude tanker MT Leader; crew safe on both, and the strikes sit within the existing SEVERE-tier mine/projectile model already priced into spawn rates, so no new mechanic follows", src:"UKMTO/gCaptain · Dec 2-3", color:"amber"},
   {text:"Maritime security contacts and at least one mine expert dispute several of the IRGC's Dec 1-2 mine claims as unknown-projectile or drone/missile strikes instead — the same mines-vs-projectiles ambiguity already captured by the existing model — while Gulf dispatches say Iran is also restricting the small tug and support vessels needed to fight fires and tow disabled tankers; a rescue-capacity squeeze, not a new confirmed hull-loss category, so the closed-strait insurance rate holds at its 15% ceiling", src:"UKMTO/gCaptain/Al-Monitor · Dec 1-2", color:"amber"},
   {text:"Independent tracker straits.live logs Day 276 of closure since the Feb 28 declaration; Tuesday's (Dec 1) Brent settle is confirmed at $94.79, up almost 5% on the session as Iran's IRGC Navy claims an escalated run of mine strikes — three tankers Tuesday and two more reported overnight into Wednesday, with fires near Khasab and in the eastern strait — so the default cargo price adjusts from $96 to the confirmed $95; WTI settled $86.41", src:"straits.live/CNBC · Dec 1-2", color:"blue"},
   {text:"Independent tracker straits.live logs Day 275 of closure since the Feb 28 declaration; Monday's (Nov 30) Brent settle is now confirmed across wire sources at $95.66, up just 22 cents (0.2%) in a thin, directionless session — essentially flat even as November closes as Brent's steepest monthly decline since the pandemic (-18%+) and WTI's worst month since March 2020 (down ~21% to an $82.40 settle) — so the default cargo price ticks up from $95 to the confirmed $96; OPEC+ ministers wrap their delayed Sunday meeting as expected, holding Q1 2027 output steady but punting the full 2027 baseline decision to June 2027 after Iraq/Kazakhstan dispute the capacity-audit math", src:"straits.live/CNBC/Reuters · Dec 1", color:"blue"},
