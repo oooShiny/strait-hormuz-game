@@ -2539,7 +2539,20 @@ const LB_MAX=10;
 // UKMTO/CENTCOM and within the existing model. No US-Iran deal or
 // confirmed reopening is reported, so straitClosed stays true.
 // straits.live logs Day 277 of closure.
-let straitClosed=true,oilPricePerBarrel=95;
+// Dec 4 2026: Thursday's (Dec 3) Brent settle is confirmed at $92.94, down
+// 2.5% (WTI eased a similar ~3% to roughly $84.36) as rising US crude
+// inventories and record US production outweighed the ongoing Gulf
+// attacks, so the default cargo price eases from $95 to the confirmed
+// $93. The IRGC claims an escalating run of mine strikes -- one tanker
+// Dec 3 fleeing via its "unauthorized southern route" under alleged US
+// air cover, then a Dec 4 follow-up claim of three tankers struck since
+// Thursday night (two north of Oman's Khasab, one off Musandam) -- none
+// independently verified by Reuters, UKMTO, or CENTCOM, so this sits
+// within the existing SEVERE-tier unconfirmed mine-claim model already
+// priced into spawn rates and no new mechanic follows. No US-Iran deal
+// or confirmed reopening is reported, so straitClosed stays true.
+// straits.live logs Day 278 of closure.
+let straitClosed=true,oilPricePerBarrel=93;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
 const SESSION_TOKEN = Math.random().toString(36).slice(2) + Date.now().toString(36);
@@ -4060,6 +4073,8 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 278 of closure since the Feb 28 declaration; Thursday's (Dec 3) Brent settle is confirmed at $92.94, down 2.5% (WTI eased a similar ~3% to roughly $84.36) as rising US crude inventories and record US production outweighed the ongoing Gulf attacks, so the default cargo price eases from $95 to the confirmed $93", src:"straits.live/Reuters · Dec 4", color:"blue"},
+  {text:"Iran's IRGC claims an escalating run of mine strikes -- one tanker Dec 3 fleeing via its \"unauthorized southern route\" under alleged US air cover, then a Dec 4 follow-up claim of three tankers struck since Thursday night, two in waters north of Oman's Khasab and one off Musandam -- none independently verified by Reuters, UKMTO, or CENTCOM, so the claims sit within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates and no new mechanic follows", src:"Reuters/gCaptain · Dec 3-4", color:"amber"},
   {text:"Independent tracker straits.live logs Day 277 of closure since the Feb 28 declaration; Wednesday's (Dec 2) Brent settle is confirmed at $95.33, up 54 cents (0.6%) as oil extends its rally on mounting attacks on Gulf shipping, so the default cargo price holds at the confirmed $95", src:"straits.live/CNBC · Dec 3", color:"blue"},
   {text:"Iran's armed forces chief of staff Gen. Ali Abdollahi warns that any strike on Iran's own electricity, gas, or oil-refining sites would draw Iranian strikes on regional energy infrastructure and oil terminals instead of a renewed strait closure — a conditional threat about widening the war, not a change to strait transit risk itself, so spawn/difficulty/insurance stay unchanged", src:"Tehran Times/CNBC · Dec 2-3", color:"red"},
   {text:"UKMTO confirms the Liberian-flagged LNG tanker MT Glasgow was struck by an unknown projectile while outbound through the strait on Dec 2, the second straight day an oil/gas carrier was hit while exiting after Dec 1's drone strike on the crude tanker MT Leader; crew safe on both, and the strikes sit within the existing SEVERE-tier mine/projectile model already priced into spawn rates, so no new mechanic follows", src:"UKMTO/gCaptain · Dec 2-3", color:"amber"},
