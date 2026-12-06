@@ -2561,6 +2561,29 @@ const LB_MAX=10;
 // confirmed reopening is reported, so spawn/difficulty/insurance stay
 // unchanged and straitClosed stays true. straits.live logs Day 279 of
 // closure.
+// Dec 6 2026: No fresh Brent settle is available over the weekend, so
+// oilPricePerBarrel holds at Friday's (Dec 4) confirmed $92 ($91.63
+// settle). Iran's IRGC claims a fifth round of mine strikes since Dec 2 --
+// five AIS-dark tankers hit mines and caught fire on an "unauthorized
+// route" Dec 5, bringing its cumulative claim to eight tankers in four
+// days -- still none independently verified by Reuters, UKMTO, or
+// CENTCOM, so this sits within the existing SEVERE-tier unconfirmed
+// mine-claim model already priced into spawn rates and no new mechanic
+// follows. Separately, a US Air Force F-16 went down near the strait off
+// Oman's coast Dec 4; CENTCOM confirms the pilot ejected and was rescued
+// by an unmanned surface vessel in good condition, but the cause is
+// disputed -- Iran's military claims it was downed by a second US F-16,
+// US officials are probing a possible friendly-fire incident, and Trump
+// says the cause (SAM strike vs. mechanical) isn't yet known. It's a US
+// military aircraft loss, not a new tanker/transit loss inside the
+// strait, so the arsenal above (spawn/difficulty/insurance) stays
+// unchanged. Iran's top security officials repeat the standing
+// seven-conditions reopening demand tied to the lapsed Islamabad MOU --
+// the same posture modeled since October -- so no US-Iran deal or
+// confirmed reopening is reported and straitClosed stays true.
+// straits.live logs Day 280 of closure (hormuz.now separately reads the
+// status as "Restricted," continuing the trackers' known day-count/status
+// disagreement already captured here).
 let straitClosed=true,oilPricePerBarrel=92;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4082,6 +4105,9 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 280 of closure since the Feb 28 declaration; no fresh Brent settle is available over the weekend, so the default cargo price holds at Friday's (Dec 4) confirmed $92 ($91.63 settle); hormuz.now separately reads the strait's status as \"Restricted,\" continuing the trackers' known day-count/status disagreement already captured here", src:"straits.live/hormuz.now · Dec 5-6", color:"blue"},
+  {text:"Iran's IRGC claims a fifth round of mine strikes since Dec 2 -- five AIS-dark tankers hit mines and caught fire on an \"unauthorized route\" Dec 5, bringing its cumulative claim to eight tankers in four days -- none independently verified by Reuters, UKMTO, or CENTCOM, so the claims sit within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates and no new mechanic follows", src:"Reuters/Intellinews · Dec 5", color:"amber"},
+  {text:"A US Air Force F-16 goes down near the Strait of Hormuz off Oman's coast; CENTCOM confirms the pilot ejected and was rescued by an unmanned surface vessel in good condition, but the cause is disputed -- Iran's military claims a second US F-16 downed it, US officials are probing a possible friendly-fire incident, and Trump says the cause isn't yet known -- a US military aircraft loss, not a new tanker/transit loss inside the strait, so spawn/difficulty/insurance stay unchanged", src:"CENTCOM/CBS News/Axios · Dec 4-5", color:"red"},
   {text:"Independent tracker straits.live logs Day 279 of closure since the Feb 28 declaration; Friday's (Dec 4) Brent settle is confirmed at $91.63, down $1.31 (1.41%) from Thursday's $92.94 as US job-loss data and rising crude inventories renewed oversupply worries even against the ongoing Gulf attacks, so the default cargo price eases from $93 to the confirmed $92; WTI settled $83.15", src:"straits.live/EnergyNow · Dec 5", color:"blue"},
   {text:"Independent tracker straits.live logs Day 278 of closure since the Feb 28 declaration; Thursday's (Dec 3) Brent settle is confirmed at $92.94, down 2.5% (WTI eased a similar ~3% to roughly $84.36) as rising US crude inventories and record US production outweighed the ongoing Gulf attacks, so the default cargo price eases from $95 to the confirmed $93", src:"straits.live/Reuters · Dec 4", color:"blue"},
   {text:"Iran's IRGC claims an escalating run of mine strikes -- one tanker Dec 3 fleeing via its \"unauthorized southern route\" under alleged US air cover, then a Dec 4 follow-up claim of three tankers struck since Thursday night, two in waters north of Oman's Khasab and one off Musandam -- none independently verified by Reuters, UKMTO, or CENTCOM, so the claims sit within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates and no new mechanic follows", src:"Reuters/gCaptain · Dec 3-4", color:"amber"},
