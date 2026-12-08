@@ -2607,6 +2607,26 @@ const LB_MAX=10;
 // (US meets them day one, Hormuz reopens day two) -- the same
 // conditional-reopening posture already modeled, so no deal is reported
 // and straitClosed stays true. straits.live logs Day 281 of closure.
+// Dec 8 2026: Monday's (Dec 7) Brent settle is still not independently
+// confirmed as of writing, so oilPricePerBarrel continues to hold at
+// Friday's (Dec 4) confirmed $92 ($91.63 settle) pending a wire-sourced
+// close. Iran's IRGC renews its mine-strike narrative, claiming four more
+// oil tankers hit mines and caught fire in the strait on an "unauthorized
+// route" -- still uncorroborated by UKMTO, Reuters, or CENTCOM, so the
+// claim sits within the existing SEVERE-tier unconfirmed mine-claim model
+// already priced into spawn rates and no new mechanic follows. CIA
+// Director Ratcliffe says the US naval blockade will cost Iran all of its
+// oil-export revenue by year's end -- the first time since the 1979
+// revolution -- and that Trump is exercising "strategic patience" rather
+// than needing a deal, projecting Iranian inflation toward 100% -- a US
+// economic-pressure narrative about Washington's strategy, not a change
+// to strait transit risk itself, so spawn/difficulty/insurance stay
+// unchanged. Separately, House Democrats tie a renewed push to curb the
+// war to the Dec 11 government-funding deadline, with the Pentagon
+// separately requesting $67B for the conflict -- a Washington funding-
+// fight story about Congress, not a change to the player's tanker or the
+// strait's mine/drone/missile model, so no mechanic follows. straitClosed
+// stays true. straits.live logs Day 282 of closure.
 let straitClosed=true,oilPricePerBarrel=92;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4128,6 +4148,10 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 282 of closure since the Feb 28 declaration; Monday's (Dec 7) Brent settle is still not independently confirmed as of writing, so the default cargo price continues to hold at Friday's (Dec 4) confirmed $92 ($91.63 settle) pending a wire-sourced close", src:"straits.live · Dec 8", color:"blue"},
+  {text:"Iran's IRGC renews its mine-strike narrative, claiming four more oil tankers hit mines and caught fire in the strait on an \"unauthorized route\" -- still uncorroborated by UKMTO, Reuters, or CENTCOM, so the claim sits within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates and no new mechanic follows", src:"IRGC/Al Arabiya · Dec 7", color:"amber"},
+  {text:"CIA Director Ratcliffe says the US naval blockade will cost Iran all of its oil-export revenue by year's end -- the first time since the 1979 revolution -- and that Trump is exercising \"strategic patience\" rather than needing a deal, projecting Iranian inflation toward 100% -- a US economic-pressure narrative about Washington's strategy, not a change to strait transit risk itself, so spawn/difficulty/insurance stay unchanged", src:"Ratcliffe/CBS News · Dec 6-7", color:"red"},
+  {text:"House Democrats tie a renewed push to curb the Iran war to the Dec 11 government-funding deadline, with the Pentagon separately requesting $67 billion for the ongoing conflict -- a Washington funding-fight story about Congress, not a change to the player's tanker or the strait's mine/drone/missile model, so no mechanic follows", src:"Stripes/Al Jazeera · Dec 7", color:"blue"},
   {text:"Independent tracker straits.live logs Day 281 of closure since the Feb 28 declaration; no Monday Brent settle is confirmed yet as of writing, so the default cargo price holds at Friday's (Dec 4) confirmed $92 ($91.63 settle) pending today's close", src:"straits.live · Dec 7", color:"blue"},
   {text:"Maritime intelligence service Marisks and UKMTO report six tanker incidents off the UAE's eastern coast in roughly 48 hours, including the Indian-flagged VLCC Desh Viraat hit by an unknown projectile at the Fujairah anchorage Dec 5 (all 33 crew safe) and a separate tanker struck by a projectile at anchor off Khor Fakkan Dec 6 (crew safe) -- none attributed or claimed, both outside the strait itself in the Gulf of Oman/UAE approaches already covered by the existing drone/mine/missile model, so no new mechanic follows", src:"Marisks/UKMTO/Reuters · Dec 5-6", color:"amber"},
   {text:"Iran's IRGC claims five tankers caught fire in the strait itself over \"multiple violations,\" still uncorroborated by UKMTO, Reuters, or CENTCOM -- the claims sit within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates and no new mechanic follows; separately, CENTCOM is reported via secondary outlets to have disabled the Angola-flagged tanker Fogas in the Gulf of Oman for leaving an Iranian port and ignoring blockade instructions -- the same Navy-disables-noncompliant-vessel mechanic already modeled", src:"CENTCOM (secondary reports)/IRGC · Dec 6", color:"red"},
