@@ -2627,6 +2627,26 @@ const LB_MAX=10;
 // fight story about Congress, not a change to the player's tanker or the
 // strait's mine/drone/missile model, so no mechanic follows. straitClosed
 // stays true. straits.live logs Day 282 of closure.
+// Dec 9 2026: Tuesday's (Dec 8) and Monday's (Dec 7) Brent settles remain
+// unconfirmed by a wire source as of writing, so oilPricePerBarrel
+// continues to hold at Friday's (Dec 4) confirmed $92 ($91.63 settle)
+// pending a sourced close. UKMTO confirms an LNG tanker was set ablaze by
+// an unknown projectile near Khasab, Oman, Dec 8; crew safe, no
+// environmental impact reported, and Qatar's foreign ministry condemns
+// the strike as an Iranian attack -- a single UKMTO-confirmed hit outside
+// the strait itself, within the existing drone/missile model already
+// modeled, so no new mechanic follows. Iran's IRGC separately claims
+// three more tankers hit mines in a "restricted southern passage" under
+// alleged US air cover, still uncorroborated by UKMTO, Reuters, or
+// CENTCOM -- within the existing SEVERE-tier unconfirmed mine-claim model
+// already priced into spawn rates. IMF PortWatch logs just 3 vessels
+// transiting Nov 29 against an 85/day pre-crisis baseline, reinforcing
+// the existing near-total-closure traffic model, not a new one. The US
+// Treasury adds fresh Iran-related sanctions on dozens of people,
+// vessels, and entities -- a Washington economic-pressure story, not a
+// change to strait transit risk, so spawn/difficulty/insurance stay
+// unchanged. straitClosed stays true. straits.live logs Day 283 of
+// closure.
 let straitClosed=true,oilPricePerBarrel=92;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4148,6 +4168,10 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 283 of closure since the Feb 28 declaration; Tuesday's (Dec 8) and Monday's (Dec 7) Brent settles remain unconfirmed by a wire source as of writing, so the default cargo price continues to hold at Friday's (Dec 4) confirmed $92 ($91.63 settle) pending a sourced close", src:"straits.live · Dec 9", color:"blue"},
+  {text:"UKMTO confirms an LNG tanker was set ablaze by an unknown projectile near Khasab, Oman -- crew safe, no environmental impact reported -- and Qatar's foreign ministry condemns the strike as an Iranian attack; a single UKMTO-confirmed hit outside the strait itself, within the existing drone/missile model already modeled, so no new mechanic follows", src:"UKMTO/Qatar MOFA · Dec 8", color:"amber"},
+  {text:"Iran's IRGC claims three more tankers hit mines in a \"restricted southern passage\" under alleged US air cover, still uncorroborated by UKMTO, Reuters, or CENTCOM -- within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates and no new mechanic follows", src:"IRGC · Dec 8", color:"red"},
+  {text:"IMF PortWatch logs just 3 vessels transiting the strait Nov 29 against an 85/day pre-crisis baseline, and the US Treasury adds fresh Iran-related sanctions on dozens of people, vessels, and entities -- reinforcing the existing near-total-closure traffic model and Washington's economic-pressure campaign, neither a change to strait transit risk, so spawn/difficulty/insurance stay unchanged", src:"IMF PortWatch/US Treasury · Dec 8-9", color:"blue"},
   {text:"Independent tracker straits.live logs Day 282 of closure since the Feb 28 declaration; Monday's (Dec 7) Brent settle is still not independently confirmed as of writing, so the default cargo price continues to hold at Friday's (Dec 4) confirmed $92 ($91.63 settle) pending a wire-sourced close", src:"straits.live · Dec 8", color:"blue"},
   {text:"Iran's IRGC renews its mine-strike narrative, claiming four more oil tankers hit mines and caught fire in the strait on an \"unauthorized route\" -- still uncorroborated by UKMTO, Reuters, or CENTCOM, so the claim sits within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates and no new mechanic follows", src:"IRGC/Al Arabiya · Dec 7", color:"amber"},
   {text:"CIA Director Ratcliffe says the US naval blockade will cost Iran all of its oil-export revenue by year's end -- the first time since the 1979 revolution -- and that Trump is exercising \"strategic patience\" rather than needing a deal, projecting Iranian inflation toward 100% -- a US economic-pressure narrative about Washington's strategy, not a change to strait transit risk itself, so spawn/difficulty/insurance stay unchanged", src:"Ratcliffe/CBS News · Dec 6-7", color:"red"},
