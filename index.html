@@ -2647,7 +2647,33 @@ const LB_MAX=10;
 // change to strait transit risk, so spawn/difficulty/insurance stay
 // unchanged. straitClosed stays true. straits.live logs Day 283 of
 // closure.
-let straitClosed=true,oilPricePerBarrel=92;
+// Dec 10 2026: Wednesday's (Dec 9) Brent settle is now confirmed at
+// $89.70, down $1.05 (-1.16%, CNBC) -- its lowest close in over two
+// weeks -- as a hefty US crude inventory build outweighs the ongoing
+// Hormuz tanker-attack risk premium. It's the first confirmed settle
+// since Friday's (Dec 4) $91.63, so oilPricePerBarrel updates from $92
+// to $90. Iran's Navy (distinct from the IRGC's parallel claims) says a
+// tanker caught fire after striking a mine in the strait, reporting the
+// vessel had gone AIS-dark and entered a restricted area hours before
+// the strike -- still uncorroborated by UKMTO, Reuters, or CENTCOM, but
+// the claimed pattern (dark targeting into a prohibited zone, then a
+// mine strike) maps directly onto the game's existing DARK_TARGET_
+// CHANCE_CLOSED/MINE_DMG_DARK_MULT mechanic, reinforcing rather than
+// changing the model. The IRGC's own running tally separately claims
+// roughly seven tankers hit by mines since Dec 4, still within the
+// existing SEVERE-tier unconfirmed mine-claim model already priced into
+// spawn rates. CENTCOM says nearly 4,000 commercial vessels and roughly
+// 1.7 billion barrels of crude have moved through the strait under US
+// escort since the blockade began -- a cumulative stat that reinforces
+// the existing escort/convoy mechanics already modeled, not a new one.
+// Elsewhere, a Houthi projectile attack reportedly hits an office tower
+// in Riyadh with injuries reported (Gulf News), and Washington adds a
+// fresh round of Iran-related sanctions -- a Saudi-mainland escalation
+// story and a Washington economic-pressure story respectively, neither
+// a change to strait transit risk, so spawn/difficulty/insurance stay
+// unchanged. straitClosed stays true. straits.live logs Day 284 of
+// closure.
+let straitClosed=true,oilPricePerBarrel=90;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
 const SESSION_TOKEN = Math.random().toString(36).slice(2) + Date.now().toString(36);
@@ -4168,6 +4194,11 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 284 of closure since the Feb 28 declaration; Wednesday's (Dec 9) Brent settle is now confirmed at $89.70, down $1.05 (-1.16%) -- its lowest close in over two weeks -- as a hefty US crude inventory build outweighs the ongoing Hormuz tanker-attack risk premium, so the default cargo price falls from $92 to $90", src:"straits.live/CNBC · Dec 10", color:"blue"},
+  {text:"Iran's Navy says a tanker caught fire after striking a mine in the strait, reporting the vessel had gone AIS-dark and entered a restricted area hours earlier -- still uncorroborated by UKMTO, Reuters, or CENTCOM, but the claimed dark-targeting-into-a-mine pattern maps directly onto the game's existing dark-AIS/mine mechanic, reinforcing rather than changing the model", src:"Iran Navy · Dec 9", color:"amber"},
+  {text:"The IRGC's running tally separately claims roughly seven tankers hit by mines since Dec 4, still within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates", src:"IRGC · Dec 9", color:"red"},
+  {text:"CENTCOM says nearly 4,000 commercial vessels and roughly 1.7 billion barrels of crude have moved through the strait under US escort since the blockade began -- a cumulative stat reinforcing the existing escort/convoy mechanics already modeled, not a new one", src:"CENTCOM · Dec 9", color:"blue"},
+  {text:"A Houthi projectile attack reportedly hits an office tower in Riyadh with injuries reported, and Washington adds a fresh round of Iran-related sanctions -- a Saudi-mainland escalation story and a Washington economic-pressure story respectively, neither a change to strait transit risk", src:"Gulf News/US Treasury · Dec 9-10", color:"red"},
   {text:"Independent tracker straits.live logs Day 283 of closure since the Feb 28 declaration; Tuesday's (Dec 8) and Monday's (Dec 7) Brent settles remain unconfirmed by a wire source as of writing, so the default cargo price continues to hold at Friday's (Dec 4) confirmed $92 ($91.63 settle) pending a sourced close", src:"straits.live · Dec 9", color:"blue"},
   {text:"UKMTO confirms an LNG tanker was set ablaze by an unknown projectile near Khasab, Oman -- crew safe, no environmental impact reported -- and Qatar's foreign ministry condemns the strike as an Iranian attack; a single UKMTO-confirmed hit outside the strait itself, within the existing drone/missile model already modeled, so no new mechanic follows", src:"UKMTO/Qatar MOFA · Dec 8", color:"amber"},
   {text:"Iran's IRGC claims three more tankers hit mines in a \"restricted southern passage\" under alleged US air cover, still uncorroborated by UKMTO, Reuters, or CENTCOM -- within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates and no new mechanic follows", src:"IRGC · Dec 8", color:"red"},
