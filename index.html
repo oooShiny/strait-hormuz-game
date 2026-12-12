@@ -2691,7 +2691,27 @@ const LB_MAX=10;
 // captured here, not a new one. No US-Iran deal or confirmed reopening
 // is reported, so spawn/difficulty/insurance stay unchanged and
 // straitClosed stays true. straits.live logs Day 285 of closure.
-let straitClosed=true,oilPricePerBarrel=90;
+// Dec 12 2026: Friday's (Dec 11) Brent settle is confirmed at $84.77,
+// down roughly 6% on the day and the lowest close since Aug 27 -- oil's
+// steepest single-day drop since the war began -- as markets react to
+// Thursday's (Dec 10) dual political shocks: the US House passed a
+// non-binding war-powers resolution 213-208 calling for US forces to
+// exit hostilities with Iran absent congressional authorization (the
+// fourth such House rebuke this year, with no enforcement mechanism and
+// no funding cut), and Israel's Knesset ousted PM Netanyahu 58-50,
+// installing former military chief Gadi Eisenkot -- seen as less
+// hawkish on Iran -- as premier. It's the first confirmed settle since
+// Thursday's $90.18, so oilPricePerBarrel updates from $90 to $85.
+// Neither event is a US-Iran deal or a confirmed strait reopening --
+// CENTCOM says it continues to fully enforce the naval blockade -- so
+// straitClosed stays true and no spawn/difficulty/insurance mechanic
+// changes follow; the drop is priced as a de-escalation-hope rally, not
+// a resolved conflict. Separately, Iran announces that starting in
+// January any vessel that called at an Israeli port will be barred from
+// the strait for 24 months -- a forward-looking policy not yet in
+// effect and not modeled as a distinct targeting criterion, so no new
+// mechanic follows. straits.live logs Day 286 of closure.
+let straitClosed=true,oilPricePerBarrel=85;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
 const SESSION_TOKEN = Math.random().toString(36).slice(2) + Date.now().toString(36);
@@ -4212,6 +4232,10 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 286 of closure since the Feb 28 declaration; Friday's (Dec 11) Brent settle is confirmed at $84.77, down roughly 6% and its lowest close since Aug 27, as markets react to Thursday's war-powers vote and Israel's change of government; the default cargo price updates from $90 to $85 to track the new settle", src:"straits.live/Reuters · Dec 12", color:"blue"},
+  {text:"The US House passes a non-binding war-powers resolution 213-208 calling for US forces to exit hostilities with Iran absent congressional authorization -- the fourth such House rebuke this year, with no enforcement mechanism and no cut to war funding, and the Senate hasn't said if it will take it up; a Washington political story, not a change to strait transit risk itself, so spawn/difficulty/insurance stay unchanged", src:"AP/CBS News · Dec 10-11", color:"blue"},
+  {text:"Israel's Knesset ousts PM Netanyahu in a 58-50 confidence vote, installing former military chief Gadi Eisenkot -- seen as less hawkish toward Iran -- as its 15th prime minister; a change in Israeli leadership, not a US-Iran deal or a confirmed strait reopening, so straitClosed stays true and no spawn/difficulty mechanic changes follow", src:"AP/Reuters · Dec 10", color:"amber"},
+  {text:"Iran announces that, starting in January, any vessel that has called at an Israeli port will be denied passage through the Strait of Hormuz for 24 months -- a forward-looking policy not yet in effect and not modeled as a distinct targeting criterion in-game, so no mechanic changes follow; the existing dark-AIS/mine and drone/missile models already price in the strait's enforcement risk", src:"Al Jazeera · Dec 11", color:"amber"},
   {text:"Independent tracker straits.live logs Day 285 of closure since the Feb 28 declaration; Thursday's (Dec 10) Brent settle is confirmed at $90.18, up 48 cents (0.5%) from Wednesday's $89.70, as fresh Gulf tanker-attack claims offset a heavy supply overhang; the settle still rounds to the existing $90 default cargo price, so it holds unchanged", src:"straits.live/Reuters · Dec 11", color:"blue"},
   {text:"Iran's IRGC Navy claims two more tankers hit naval mines -- one north of Oman's Ghanam Island, one in the eastern strait -- again saying the vessel had gone AIS-dark on an \"unauthorized route,\" the same claimed pattern already mapped onto the game's dark-AIS/mine mechanic, so no new mechanic follows; still uncorroborated by UKMTO, Reuters, or CENTCOM, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates", src:"IRGC/Tasnim · Dec 11", color:"red"},
   {text:"Maritime reports say more tanker owners are staying away from picking up cargoes near the strait as the mine-claim run continues, reinforcing the existing near-total-closure traffic model already captured here, not a new one", src:"Bloomberg/gCaptain · Dec 11", color:"amber"},
