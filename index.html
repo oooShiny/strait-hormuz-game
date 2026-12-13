@@ -2711,6 +2711,21 @@ const LB_MAX=10;
 // the strait for 24 months -- a forward-looking policy not yet in
 // effect and not modeled as a distinct targeting criterion, so no new
 // mechanic follows. straits.live logs Day 286 of closure.
+// Dec 13 2026: no Brent settle to confirm for Saturday or Sunday --
+// futures markets are closed on weekends -- so oilPricePerBarrel holds
+// at the Dec 11 confirmed $85. Iran's IRGC Navy claims three more
+// tankers hit naval mines since Saturday night -- one in the eastern
+// strait, two north of Oman's Ghanam Island -- again framing the
+// claims around US air escort failing to stop them; still
+// uncorroborated by CENTCOM, UKMTO, or Reuters, so it stays within the
+// existing SEVERE-tier unconfirmed mine-claim model already priced
+// into spawn rates, and no new mechanic follows. The IRGC separately
+// claims it downed a US MQ-9 drone overnight, and Saudi-led coalition
+// forces intercept a Houthi drone aimed at Riyadh -- both outside the
+// strait itself and not a tanker loss or mine strike inside it. No
+// US-Iran deal or confirmed strait reopening is reported, so
+// straitClosed stays true and spawn/difficulty/insurance are
+// unchanged. straits.live logs Day 287 of closure.
 let straitClosed=true,oilPricePerBarrel=85;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4232,6 +4247,9 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 287 of closure since the Feb 28 declaration; no Brent settle is available for Saturday or Sunday with futures markets closed for the weekend, so the default cargo price holds at the Dec 11 confirmed $85", src:"straits.live · Dec 13", color:"blue"},
+  {text:"Iran's IRGC Navy claims three more tankers hit naval mines since Saturday night -- one in the eastern strait, two north of Oman's Ghanam Island -- saying the strikes came despite US air escort; still uncorroborated by CENTCOM, UKMTO, or Reuters, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC/Tasnim/Al Jazeera · Dec 13", color:"red"},
+  {text:"The IRGC separately claims it downed a US MQ-9 reconnaissance drone overnight, while Saudi-led coalition forces intercept a Houthi drone aimed at Riyadh -- both outside the strait itself and not a tanker loss or mine strike inside it, so straitClosed stays true and the closed-strait arsenal is unchanged", src:"Al Jazeera/Gulf News · Dec 13", color:"amber"},
   {text:"Independent tracker straits.live logs Day 286 of closure since the Feb 28 declaration; Friday's (Dec 11) Brent settle is confirmed at $84.77, down roughly 6% and its lowest close since Aug 27, as markets react to Thursday's war-powers vote and Israel's change of government; the default cargo price updates from $90 to $85 to track the new settle", src:"straits.live/Reuters · Dec 12", color:"blue"},
   {text:"The US House passes a non-binding war-powers resolution 213-208 calling for US forces to exit hostilities with Iran absent congressional authorization -- the fourth such House rebuke this year, with no enforcement mechanism and no cut to war funding, and the Senate hasn't said if it will take it up; a Washington political story, not a change to strait transit risk itself, so spawn/difficulty/insurance stay unchanged", src:"AP/CBS News · Dec 10-11", color:"blue"},
   {text:"Israel's Knesset ousts PM Netanyahu in a 58-50 confidence vote, installing former military chief Gadi Eisenkot -- seen as less hawkish toward Iran -- as its 15th prime minister; a change in Israeli leadership, not a US-Iran deal or a confirmed strait reopening, so straitClosed stays true and no spawn/difficulty mechanic changes follow", src:"AP/Reuters · Dec 10", color:"amber"},
