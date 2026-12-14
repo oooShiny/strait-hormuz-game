@@ -2726,6 +2726,28 @@ const LB_MAX=10;
 // US-Iran deal or confirmed strait reopening is reported, so
 // straitClosed stays true and spawn/difficulty/insurance are
 // unchanged. straits.live logs Day 287 of closure.
+// Dec 14 2026: no Monday Brent settle yet to confirm this early --
+// futures markets haven't closed for the day -- so oilPricePerBarrel
+// holds at the Dec 11 confirmed $85. Iran's navy (Tasnim) renews the
+// mine-claim tally into Monday, reporting three more tankers (one
+// report says four, citing an AIS-dark vessel) caught fire after
+// hitting mines in a restricted area of the eastern strait, on top of
+// the five-tanker Sunday tally already logged Dec 13 -- still within
+// the existing SEVERE-tier unconfirmed mine-claim model already priced
+// into spawn rates, so no new mechanic follows. CENTCOM explicitly
+// disputes the claims on X, saying no ship has ever struck a mine in
+// an internationally recognized Hormuz traffic lane and calling it
+// "yet another IRGC attempt to intimidate regional commercial shipping
+// through disinformation" -- a sharper denial than past "uncorroborated"
+// framing but still a dispute, not independent confirmation either way,
+// so the model is unchanged. UKMTO's weekly overview (published Dec 11)
+// logs 161 corroborated strait transits over the prior week (70
+// outbound, 91 inbound) against 8 recorded incidents -- traffic still
+// roughly 80% below pre-conflict levels, reinforcing the existing
+// near-total-closure traffic model already captured here, not a new
+// one. No US-Iran deal or confirmed strait reopening is reported, so
+// straitClosed stays true and spawn/difficulty/insurance stay
+// unchanged. straits.live logs Day 288 of closure.
 let straitClosed=true,oilPricePerBarrel=85;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4247,6 +4269,10 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 288 of closure since the Feb 28 declaration; no Brent settle is available yet Monday with futures markets still open for the day, so the default cargo price holds at the Dec 11 confirmed $85", src:"straits.live · Dec 14", color:"blue"},
+  {text:"Iran's navy renews the mine-claim tally into Monday, reporting three more tankers (one report says four, citing an AIS-dark vessel) caught fire after hitting mines in a restricted area of the eastern strait, on top of the five-tanker Sunday tally already logged; still uncorroborated by CENTCOM, UKMTO, or Reuters, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"Tasnim/gCaptain/US News · Dec 14", color:"red"},
+  {text:"CENTCOM explicitly disputes the claims on X, saying no ship has ever struck a mine in an internationally recognized Hormuz traffic lane and calling it \"yet another IRGC attempt to intimidate regional commercial shipping through disinformation\" -- a sharper denial than the usual \"uncorroborated\" framing but still a dispute, not independent confirmation either way, so the model is unchanged", src:"CENTCOM/Gulf News · Dec 14", color:"amber"},
+  {text:"UKMTO's weekly overview (published Dec 11) logs 161 corroborated strait transits over the prior week -- 70 outbound, 91 inbound -- against 8 recorded incidents, with traffic still roughly 80% below pre-conflict levels, reinforcing the existing near-total-closure traffic model already captured here, not a new one", src:"UKMTO · Dec 11", color:"blue"},
   {text:"Independent tracker straits.live logs Day 287 of closure since the Feb 28 declaration; no Brent settle is available for Saturday or Sunday with futures markets closed for the weekend, so the default cargo price holds at the Dec 11 confirmed $85", src:"straits.live · Dec 13", color:"blue"},
   {text:"Iran's IRGC Navy claims three more tankers hit naval mines since Saturday night -- one in the eastern strait, two north of Oman's Ghanam Island -- saying the strikes came despite US air escort; still uncorroborated by CENTCOM, UKMTO, or Reuters, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC/Tasnim/Al Jazeera · Dec 13", color:"red"},
   {text:"The IRGC separately claims it downed a US MQ-9 reconnaissance drone overnight, while Saudi-led coalition forces intercept a Houthi drone aimed at Riyadh -- both outside the strait itself and not a tanker loss or mine strike inside it, so straitClosed stays true and the closed-strait arsenal is unchanged", src:"Al Jazeera/Gulf News · Dec 13", color:"amber"},
