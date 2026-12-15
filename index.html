@@ -2748,6 +2748,27 @@ const LB_MAX=10;
 // one. No US-Iran deal or confirmed strait reopening is reported, so
 // straitClosed stays true and spawn/difficulty/insurance stay
 // unchanged. straits.live logs Day 288 of closure.
+// Dec 15 2026: Tuesday's Brent settle isn't out yet this early and
+// Monday's close is reported inconsistently across wires (intraday
+// quotes from roughly $84.80 to $86.35, with no single sourced settle
+// figure), but every outlet agrees it stayed in a tight band around
+// the existing default, so oilPricePerBarrel holds at $85 rather than
+// move on unreliable numbers. UKMTO logs two separate confirmed
+// projectile strikes on outbound tankers Monday -- one at 00:05 UTC
+// ~11nm northeast of Limah, Oman (struck to starboard, caught fire, no
+// casualties) and a second near Khasab around 17:07 UTC -- its second
+// verified strike of the day; these are corroborated hits like the
+// Dec 7/9 LNG-tanker strikes already modeled, not a new weapon or
+// damage tier, so no mechanic follows. Iran's mine-claim tally (5
+// Sunday, 3 more Monday) and CENTCOM's denial are unchanged from
+// yesterday's logged figures. Separately, oil-market coverage notes
+// Brent/WTI sitting near 4-month lows even with the attacks, as
+// IEA/bank forecasts of a 2027 supply glut outweigh the strait-risk
+// premium -- color on why the price model tracks confirmed settles
+// rather than headline risk, not a new mechanic. No US-Iran deal or
+// confirmed reopening is reported, so straitClosed stays true and
+// spawn/difficulty/insurance are unchanged. straits.live logs Day 289
+// of closure.
 let straitClosed=true,oilPricePerBarrel=85;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4269,6 +4290,9 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 289 of closure since the Feb 28 declaration; Tuesday's Brent settle isn't available this early and Monday's close is reported inconsistently across wires (no single sourced settle figure, though quotes cluster near the existing default), so the default cargo price holds at the Dec 11 confirmed $85", src:"straits.live · Dec 15", color:"blue"},
+  {text:"UKMTO logs two separate confirmed projectile strikes on outbound tankers Monday -- one at 00:05 UTC about 11nm northeast of Limah, Oman, struck to starboard and set afire with no casualties reported, and a second near Khasab around 17:07 UTC, its second verified strike of the day; corroborated hits consistent with the LNG-tanker strikes already modeled, not a new weapon or damage tier, so no mechanic follows", src:"UKMTO/gCaptain · Dec 14-15", color:"red"},
+  {text:"Oil market coverage notes Brent and WTI sitting near 4-month lows even with the fresh tanker strikes, as IEA and bank forecasts of a 2027 supply glut continue to outweigh the strait-risk premium -- reinforcing that the in-game price tracks confirmed settles rather than headline risk, not a new mechanic", src:"Reuters/TT News · Dec 15", color:"amber"},
   {text:"Independent tracker straits.live logs Day 288 of closure since the Feb 28 declaration; no Brent settle is available yet Monday with futures markets still open for the day, so the default cargo price holds at the Dec 11 confirmed $85", src:"straits.live · Dec 14", color:"blue"},
   {text:"Iran's navy renews the mine-claim tally into Monday, reporting three more tankers (one report says four, citing an AIS-dark vessel) caught fire after hitting mines in a restricted area of the eastern strait, on top of the five-tanker Sunday tally already logged; still uncorroborated by CENTCOM, UKMTO, or Reuters, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"Tasnim/gCaptain/US News · Dec 14", color:"red"},
   {text:"CENTCOM explicitly disputes the claims on X, saying no ship has ever struck a mine in an internationally recognized Hormuz traffic lane and calling it \"yet another IRGC attempt to intimidate regional commercial shipping through disinformation\" -- a sharper denial than the usual \"uncorroborated\" framing but still a dispute, not independent confirmation either way, so the model is unchanged", src:"CENTCOM/Gulf News · Dec 14", color:"amber"},
