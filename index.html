@@ -2769,6 +2769,28 @@ const LB_MAX=10;
 // confirmed reopening is reported, so straitClosed stays true and
 // spawn/difficulty/insurance are unchanged. straits.live logs Day 289
 // of closure.
+// Dec 16 2026: no single sourced Brent settle is found for Monday or
+// Tuesday this week -- wire reports and secondary data feeds disagree
+// on the exact print even as they agree prices are sitting near
+// 4-month lows -- so oilPricePerBarrel holds at $85 rather than move on
+// unreliable numbers. Iran's IRGC Navy renews its mine-claim tally,
+// reporting two more tankers exploded and caught fire after striking
+// naval mines (one near Khasab, one in the eastern strait); still
+// uncorroborated by CENTCOM, UKMTO, or Reuters, within the existing
+// SEVERE-tier unconfirmed mine-claim model already priced into spawn
+// rates, so no new mechanic follows. Separately, UKMTO logs a
+// confirmed projectile strike on an outbound bulk carrier off Oman
+// (no significant damage reported) and a Qatari LNG carrier is hit by
+// an unidentified object -- both corroborated hits consistent with the
+// LNG-tanker and bulk-carrier strikes already modeled, not a new
+// weapon, target type, or damage tier. An Iranian army official
+// separately threatens "preemptive operations" against US vessels in
+// the strait -- rhetoric consistent with Iran's "preemptive" military
+// posture already reported since October, not a new action or a
+// confirmed engagement, so no mechanic follows. No US-Iran deal or
+// confirmed strait reopening is reported, so straitClosed stays true
+// and spawn/difficulty/insurance are unchanged. straits.live logs Day
+// 290 of closure.
 let straitClosed=true,oilPricePerBarrel=85;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4290,6 +4312,10 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 290 of closure since the Feb 28 declaration; no single sourced Brent settle is found for this week's sessions even as reports agree prices sit near 4-month lows, so the default cargo price holds at the Dec 11 confirmed $85", src:"straits.live · Dec 16", color:"blue"},
+  {text:"UKMTO logs a confirmed projectile strike on an outbound bulk carrier off Oman with no significant damage reported, and a Qatari LNG carrier is separately hit by an unidentified object -- both corroborated hits consistent with the LNG-tanker and bulk-carrier strikes already modeled, not a new weapon, target type, or damage tier, so no mechanic follows", src:"UKMTO/Gulf News · Dec 15-16", color:"red"},
+  {text:"Iran's IRGC Navy renews its mine-claim tally, reporting two more tankers exploded and caught fire after striking naval mines -- one near Khasab, one in the eastern strait; still uncorroborated by CENTCOM, UKMTO, or Reuters, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC/Tasnim/PressTV · Dec 15-16", color:"red"},
+  {text:"An Iranian army official separately threatens \"preemptive operations\" against US vessels in the strait -- rhetoric consistent with Iran's \"preemptive\" military posture already reported since October, not a new action or a confirmed engagement, so straitClosed stays true and no mechanic follows", src:"Al Jazeera · Dec 16", color:"amber"},
   {text:"Independent tracker straits.live logs Day 289 of closure since the Feb 28 declaration; Tuesday's Brent settle isn't available this early and Monday's close is reported inconsistently across wires (no single sourced settle figure, though quotes cluster near the existing default), so the default cargo price holds at the Dec 11 confirmed $85", src:"straits.live · Dec 15", color:"blue"},
   {text:"UKMTO logs two separate confirmed projectile strikes on outbound tankers Monday -- one at 00:05 UTC about 11nm northeast of Limah, Oman, struck to starboard and set afire with no casualties reported, and a second near Khasab around 17:07 UTC, its second verified strike of the day; corroborated hits consistent with the LNG-tanker strikes already modeled, not a new weapon or damage tier, so no mechanic follows", src:"UKMTO/gCaptain · Dec 14-15", color:"red"},
   {text:"Oil market coverage notes Brent and WTI sitting near 4-month lows even with the fresh tanker strikes, as IEA and bank forecasts of a 2027 supply glut continue to outweigh the strait-risk premium -- reinforcing that the in-game price tracks confirmed settles rather than headline risk, not a new mechanic", src:"Reuters/TT News · Dec 15", color:"amber"},
