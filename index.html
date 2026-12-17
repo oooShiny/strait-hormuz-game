@@ -2791,7 +2791,20 @@ const LB_MAX=10;
 // confirmed strait reopening is reported, so straitClosed stays true
 // and spawn/difficulty/insurance are unchanged. straits.live logs Day
 // 290 of closure.
-let straitClosed=true,oilPricePerBarrel=85;
+// Dec 17 2026: Tuesday's (Dec 16) Brent settle is now confirmed across
+// wire sources at $86.18, up $3.01 (3.62%) -- its largest daily rise
+// since Dec 1 -- recovering off Monday's four-month low on a surprise
+// US crude-inventory draw plus fresh Gulf tanker-attack headlines, so
+// the default cargo price updates from $85 to the confirmed $86.
+// Iran's IRGC Navy renews its mine-claim tally into Tuesday, reporting
+// four more tankers exploding and catching fire after striking naval
+// mines; still uncorroborated by CENTCOM, UKMTO, or Reuters, within
+// the existing SEVERE-tier unconfirmed mine-claim model already
+// priced into spawn rates, so no new mechanic follows. No US-Iran deal
+// or confirmed strait reopening is reported, so straitClosed stays
+// true and spawn/difficulty/insurance are unchanged. straits.live logs
+// Day 291 of closure.
+let straitClosed=true,oilPricePerBarrel=86;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
 const SESSION_TOKEN = Math.random().toString(36).slice(2) + Date.now().toString(36);
@@ -4312,6 +4325,9 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 291 of closure since the Feb 28 declaration; Tuesday's (Dec 16) Brent settle is now confirmed across wire sources at $86.18, up $3.01 (3.62%) -- its largest daily rise since Dec 1 -- recovering off Monday's four-month low; the default cargo price updates from $85 to the confirmed $86", src:"straits.live/Reuters · Dec 17", color:"blue"},
+  {text:"Oil's rebound is credited to a surprise US crude-inventory draw plus fresh Gulf tanker-attack headlines outweighing 2027 supply-glut forecasts for a session -- the same confirmed-settle-driven price model already in use here, not a new mechanic; WTI settled $78.34 (+2.97%), its biggest daily gain since Dec 1", src:"Reuters/DTN · Dec 16-17", color:"amber"},
+  {text:"Iran's IRGC Navy renews its mine-claim tally into Tuesday, reporting four more tankers exploding and catching fire after striking naval mines in the strait; still uncorroborated by CENTCOM, UKMTO, or Reuters, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC/Tasnim · Dec 16-17", color:"red"},
   {text:"Independent tracker straits.live logs Day 290 of closure since the Feb 28 declaration; no single sourced Brent settle is found for this week's sessions even as reports agree prices sit near 4-month lows, so the default cargo price holds at the Dec 11 confirmed $85", src:"straits.live · Dec 16", color:"blue"},
   {text:"UKMTO logs a confirmed projectile strike on an outbound bulk carrier off Oman with no significant damage reported, and a Qatari LNG carrier is separately hit by an unidentified object -- both corroborated hits consistent with the LNG-tanker and bulk-carrier strikes already modeled, not a new weapon, target type, or damage tier, so no mechanic follows", src:"UKMTO/Gulf News · Dec 15-16", color:"red"},
   {text:"Iran's IRGC Navy renews its mine-claim tally, reporting two more tankers exploded and caught fire after striking naval mines -- one near Khasab, one in the eastern strait; still uncorroborated by CENTCOM, UKMTO, or Reuters, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC/Tasnim/PressTV · Dec 15-16", color:"red"},
