@@ -2827,7 +2827,27 @@ const LB_MAX=10;
 // reopening is reported, so straitClosed stays true and
 // spawn/difficulty/insurance mechanics are otherwise unchanged.
 // straits.live logs Day 292 of closure.
-let straitClosed=true,oilPricePerBarrel=88;
+// Dec 19 2026: Friday's (Dec 18) Brent settle is now confirmed across
+// wire sources at $90.02 (+36 cents), capping a 6.19% weekly gain --
+// the biggest weekly gain in two months -- so oilPricePerBarrel
+// updates from $88 to the confirmed $90. Reuters tallies at least
+// eight oil tankers struck across the Gulf in a single 24-hour
+// stretch Thursday (Dec 17), the highest single-day toll since the
+// war began Feb 28 -- drone strikes on tankers loading near Iraq's
+// Basra and strikes on vessels mid ship-to-ship transfer off the UAE
+// coast/Fujairah; Verisk Maplecroft says over half of attacks since
+// Dec 1 have occurred outside the strait itself. This is within the
+// existing Gulf-wide attack-tally and STS-targeting patterns already
+// modeled since prior updates -- a record count, not a new weapon,
+// target type, or mechanic. Iran's FM Araghchi separately says Tehran
+// submitted a written two-day sequencing plan in Accra Dec 15 --
+// Washington implements agreed measures day one, Iran reopens the
+// strait and resumes talks day two -- the same conditional-reopening
+// posture already modeled since September; no deal is reported. No
+// US-Iran deal or confirmed strait reopening follows, so straitClosed
+// stays true and spawn/difficulty/insurance mechanics are otherwise
+// unchanged. straits.live logs Day 293 of closure.
+let straitClosed=true,oilPricePerBarrel=90;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
 const SESSION_TOKEN = Math.random().toString(36).slice(2) + Date.now().toString(36);
@@ -4348,6 +4368,9 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 293 of closure since the Feb 28 declaration; Friday's (Dec 18) Brent settle is now confirmed across wire sources at $90.02, up 36 cents and capping a 6.19% weekly gain -- the biggest weekly gain in two months; the default cargo price updates from $88 to the confirmed $90", src:"straits.live/Reuters · Dec 19", color:"blue"},
+  {text:"Reuters tallies at least eight oil tankers struck across the Gulf in a single 24-hour stretch Thursday -- the highest single-day toll since the war began Feb 28 -- including drone strikes on tankers loading near Iraq's Basra and strikes on vessels mid ship-to-ship transfer off the UAE coast; Verisk Maplecroft says over half of attacks since Dec 1 have occurred outside the strait itself, within the existing Gulf-wide attack-tally and STS-targeting patterns already modeled, a record count but not a new weapon, target, or mechanic", src:"Reuters/Verisk Maplecroft · Dec 17-18", color:"red"},
+  {text:"Iran's FM Araghchi says Tehran submitted a written two-day sequencing plan in Accra -- Washington implements agreed measures day one, Iran reopens the strait and resumes talks day two -- the same conditional-reopening posture already modeled since September; no deal is reported and straitClosed stays true", src:"Araghchi/Reuters · Dec 15-16", color:"amber"},
   {text:"Independent tracker straits.live logs Day 292 of closure since the Feb 28 declaration; Thursday's (Dec 17) Brent settle is now confirmed across wire sources around $88, a second straight daily rise off Monday's four-month low; the default cargo price updates from $86 to the confirmed $88", src:"straits.live/Reuters · Dec 18", color:"blue"},
   {text:"Iran's IRGC Navy declares a \"new phase of management, intelligent monitoring, and control\" of Hormuz traffic, with an army spokesman saying vessel owners and captains must coordinate with Iran's armed forces and get permission from the Persian Gulf Strait Authority -- a rebranding of the PGSA permission-and-toll regime already modeled since August, not a new authority or capability, so no mechanic follows", src:"Washington Times/Korea Times · Dec 16-17", color:"amber"},
   {text:"Iran pairs the announcement with a renewed mine-claim tally -- reports range 2-4 tankers exploding or catching fire in the east and west of the strait -- still uncorroborated by CENTCOM, which maintains the primary transit routes were cleared of mines and remain clear; within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC/CENTCOM · Dec 16-17", color:"red"},
