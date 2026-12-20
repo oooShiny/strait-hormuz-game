@@ -2847,6 +2847,17 @@ const LB_MAX=10;
 // US-Iran deal or confirmed strait reopening follows, so straitClosed
 // stays true and spawn/difficulty/insurance mechanics are otherwise
 // unchanged. straits.live logs Day 293 of closure.
+// Dec 20 2026: No new Brent settle is reported over the weekend, so
+// oilPricePerBarrel holds at Friday's confirmed $90. Iran's IRGC Navy
+// renews its mine-claim tally into Saturday (Dec 19), reporting two
+// tankers exploding and catching fire after striking naval mines --
+// one north of Oman's Al Ghanam Island, the other in the strait's
+// eastern waters -- still uncorroborated by CENTCOM or UKMTO, within
+// the existing SEVERE-tier unconfirmed mine-claim model already priced
+// into spawn rates, so no new mechanic follows. No US-Iran deal or
+// confirmed strait reopening is reported, so straitClosed stays true
+// and spawn/difficulty/insurance mechanics are unchanged. straits.live
+// logs Day 294 of closure.
 let straitClosed=true,oilPricePerBarrel=90;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4368,6 +4379,8 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 294 of closure since the Feb 28 declaration; no new Brent settle is reported over the weekend, so the default cargo price holds at Friday's confirmed $90", src:"straits.live · Dec 20", color:"blue"},
+  {text:"Iran's IRGC Navy renews its mine-claim tally into Saturday, reporting two tankers exploding and catching fire after striking naval mines -- one north of Oman's Al Ghanam Island, the other in the strait's eastern waters -- still uncorroborated by CENTCOM or UKMTO, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC · Dec 19", color:"red"},
   {text:"Independent tracker straits.live logs Day 293 of closure since the Feb 28 declaration; Friday's (Dec 18) Brent settle is now confirmed across wire sources at $90.02, up 36 cents and capping a 6.19% weekly gain -- the biggest weekly gain in two months; the default cargo price updates from $88 to the confirmed $90", src:"straits.live/Reuters · Dec 19", color:"blue"},
   {text:"Reuters tallies at least eight oil tankers struck across the Gulf in a single 24-hour stretch Thursday -- the highest single-day toll since the war began Feb 28 -- including drone strikes on tankers loading near Iraq's Basra and strikes on vessels mid ship-to-ship transfer off the UAE coast; Verisk Maplecroft says over half of attacks since Dec 1 have occurred outside the strait itself, within the existing Gulf-wide attack-tally and STS-targeting patterns already modeled, a record count but not a new weapon, target, or mechanic", src:"Reuters/Verisk Maplecroft · Dec 17-18", color:"red"},
   {text:"Iran's FM Araghchi says Tehran submitted a written two-day sequencing plan in Accra -- Washington implements agreed measures day one, Iran reopens the strait and resumes talks day two -- the same conditional-reopening posture already modeled since September; no deal is reported and straitClosed stays true", src:"Araghchi/Reuters · Dec 15-16", color:"amber"},
