@@ -2858,6 +2858,13 @@ const LB_MAX=10;
 // confirmed strait reopening is reported, so straitClosed stays true
 // and spawn/difficulty/insurance mechanics are unchanged. straits.live
 // logs Day 294 of closure.
+// Dec 21 2026: No Monday Brent settle is reported yet this early --
+// futures markets haven't closed for the day -- so oilPricePerBarrel
+// holds at Friday's (Dec 18) confirmed $90. No new IRGC mine claim,
+// UKMTO/CENTCOM-confirmed strike, or US-Iran deal is found past
+// Saturday's (Dec 19) two-tanker claim already logged Dec 20, so
+// straitClosed stays true and spawn/difficulty/insurance mechanics are
+// unchanged. straits.live logs Day 295 of closure.
 let straitClosed=true,oilPricePerBarrel=90;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4379,6 +4386,7 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 295 of closure since the Feb 28 declaration; no Monday Brent settle is reported yet this early in the session, so the default cargo price holds at Friday's confirmed $90, and no new IRGC mine claim or UKMTO/CENTCOM-confirmed strike is found past Saturday's two-tanker claim already logged", src:"straits.live · Dec 21", color:"blue"},
   {text:"Independent tracker straits.live logs Day 294 of closure since the Feb 28 declaration; no new Brent settle is reported over the weekend, so the default cargo price holds at Friday's confirmed $90", src:"straits.live · Dec 20", color:"blue"},
   {text:"Iran's IRGC Navy renews its mine-claim tally into Saturday, reporting two tankers exploding and catching fire after striking naval mines -- one north of Oman's Al Ghanam Island, the other in the strait's eastern waters -- still uncorroborated by CENTCOM or UKMTO, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC · Dec 19", color:"red"},
   {text:"Independent tracker straits.live logs Day 293 of closure since the Feb 28 declaration; Friday's (Dec 18) Brent settle is now confirmed across wire sources at $90.02, up 36 cents and capping a 6.19% weekly gain -- the biggest weekly gain in two months; the default cargo price updates from $88 to the confirmed $90", src:"straits.live/Reuters · Dec 19", color:"blue"},
