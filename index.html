@@ -2865,7 +2865,18 @@ const LB_MAX=10;
 // Saturday's (Dec 19) two-tanker claim already logged Dec 20, so
 // straitClosed stays true and spawn/difficulty/insurance mechanics are
 // unchanged. straits.live logs Day 295 of closure.
-let straitClosed=true,oilPricePerBarrel=90;
+// Dec 22 2026: Monday's (Dec 21) Brent settle is now confirmed across
+// wire sources at $90.61, up 59 cents on the day, so oilPricePerBarrel
+// updates from $90 to the confirmed $91. Iran's army/navy claims a
+// tanker struck a naval mine and caught fire in the eastern Strait
+// Monday evening (Dec 21) -- a single new claim, still uncorroborated
+// by CENTCOM or UKMTO, within the existing SEVERE-tier unconfirmed
+// mine-claim model already priced into spawn rates, so no new
+// mechanic follows. No US-Iran deal or confirmed strait reopening is
+// reported, so straitClosed stays true and spawn/difficulty/insurance
+// mechanics are otherwise unchanged. straits.live logs Day 296 of
+// closure.
+let straitClosed=true,oilPricePerBarrel=91;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
 const SESSION_TOKEN = Math.random().toString(36).slice(2) + Date.now().toString(36);
@@ -4386,6 +4397,8 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 296 of closure since the Feb 28 declaration; Monday's (Dec 21) Brent settle is now confirmed across wire sources at $90.61, up 59 cents on the day; the default cargo price updates from $90 to the confirmed $91", src:"straits.live/Reuters · Dec 22", color:"blue"},
+  {text:"Iran's army/navy claims a tanker struck a naval mine and caught fire in the eastern Strait of Hormuz Monday evening -- a single new claim, still uncorroborated by CENTCOM or UKMTO, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"Iran state media · Dec 21-22", color:"red"},
   {text:"Independent tracker straits.live logs Day 295 of closure since the Feb 28 declaration; no Monday Brent settle is reported yet this early in the session, so the default cargo price holds at Friday's confirmed $90, and no new IRGC mine claim or UKMTO/CENTCOM-confirmed strike is found past Saturday's two-tanker claim already logged", src:"straits.live · Dec 21", color:"blue"},
   {text:"Independent tracker straits.live logs Day 294 of closure since the Feb 28 declaration; no new Brent settle is reported over the weekend, so the default cargo price holds at Friday's confirmed $90", src:"straits.live · Dec 20", color:"blue"},
   {text:"Iran's IRGC Navy renews its mine-claim tally into Saturday, reporting two tankers exploding and catching fire after striking naval mines -- one north of Oman's Al Ghanam Island, the other in the strait's eastern waters -- still uncorroborated by CENTCOM or UKMTO, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC · Dec 19", color:"red"},
