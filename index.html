@@ -2907,6 +2907,27 @@ const LB_MAX=10;
 // or confirmed strait reopening is reported, so spawn/difficulty/
 // insurance mechanics are otherwise unchanged. straits.live logs Day
 // 298 of closure.
+// Dec 25 2026: Thursday's (Dec 24) Brent settle is now confirmed
+// across wire sources at $90.80, up 15 cents (0.17%) from Wednesday's
+// confirmed $90.65 -- a second flat session after Wednesday's
+// war-premium unwind -- so oilPricePerBarrel holds at the confirmed
+// $91. WTI settled $80.93, down 0.44%. Iran's IRGC separately claims
+// three tankers struck naval mines early Wednesday (Dec 23) in the
+// strait -- still uncorroborated by CENTCOM, which maintains no ship
+// has ever struck a mine in the strait's internationally recognized
+// traffic lanes, within the existing SEVERE-tier unconfirmed
+// mine-claim model already priced into spawn rates, so no new
+// mechanic follows. UKMTO confirms two further Gulf-of-Oman strikes
+// Thursday (Dec 24): a tanker hit 19nm northeast of Khasab with no
+// casualties, and the Nicaragua-flagged tanker MT Al Tarf struck by an
+// unknown projectile 22nm north of Sohar with multiple casualties --
+// India's shipping ministry reports two crew missing and three
+// injured -- both within the existing projectile-strike pattern
+// already modeled, not a new weapon or damage tier. No US-Iran deal or
+// confirmed strait reopening is reported -- Tehran continues to
+// condition reopening on a return to the lapsed Jun 17 MOU terms -- so
+// straitClosed stays true and spawn/difficulty/insurance mechanics are
+// otherwise unchanged. straits.live logs Day 299 of closure.
 let straitClosed=true,oilPricePerBarrel=91;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4428,6 +4449,9 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 299 of closure since the Feb 28 declaration; Thursday's (Dec 24) Brent settle is now confirmed across wire sources at $90.80, up 15 cents (0.17%) from Wednesday's confirmed $90.65, a second flat session after Wednesday's war-premium unwind; the default cargo price holds at the confirmed $91; WTI settled $80.93, down 0.44%", src:"Reuters/CNBC · Dec 24-25", color:"blue"},
+  {text:"Iran's IRGC claims three tankers struck naval mines early Wednesday (Dec 23) in the Strait of Hormuz -- still uncorroborated by CENTCOM, which maintains no ship has ever struck a mine in the strait's internationally recognized traffic lanes, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC/CENTCOM · Dec 23", color:"red"},
+  {text:"UKMTO confirms two further Gulf-of-Oman strikes Thursday (Dec 24): a tanker hit 19 nautical miles northeast of Khasab with no casualties, and the Nicaragua-flagged tanker MT Al Tarf struck by an unknown projectile 22 nautical miles north of Sohar with multiple casualties -- India's shipping ministry reports two crew missing and three injured -- both within the existing projectile-strike pattern already modeled, not a new weapon or damage tier", src:"UKMTO/Reuters · Dec 24", color:"red"},
   {text:"Independent tracker straits.live logs Day 298 of closure since the Feb 28 declaration; Wednesday's (Dec 23) Brent settle is now confirmed across wire sources at $90.65, down $3.25 (3.46%) from Tuesday's confirmed $93.90, as President Trump tells reporters no immediate US military action against Iran is planned, easing the war-premium rally; the default cargo price eases from $93 to the confirmed $91; WTI settled $81.29, down 3.62%", src:"CNBC/Admiral Markets · Dec 23-24", color:"blue"},
   {text:"President Trump rules out immediate US military action against Iran, a notable cooling from the week's escalatory rhetoric -- but no ceasefire, negotiated deal, or confirmed strait reopening follows, so straitClosed stays true and spawn/difficulty/insurance mechanics are otherwise unchanged", src:"CNBC · Dec 23", color:"amber"},
   {text:"UKMTO logs a time-late report of an LNG tanker struck by an unknown projectile in the Arabian Gulf approaches to the strait -- a corroborated hit consistent with the LNG-tanker strikes already modeled, not a new weapon or damage tier, so no mechanic follows", src:"UKMTO/Newsquawk · Dec 23", color:"red"},
