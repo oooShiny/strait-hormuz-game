@@ -2928,6 +2928,15 @@ const LB_MAX=10;
 // condition reopening on a return to the lapsed Jun 17 MOU terms -- so
 // straitClosed stays true and spawn/difficulty/insurance mechanics are
 // otherwise unchanged. straits.live logs Day 299 of closure.
+// Dec 26 2026: No Friday (Dec 25) Brent settle is reported -- ICE and
+// NYMEX markets were closed for the Christmas holiday -- so
+// oilPricePerBarrel holds at Thursday's (Dec 24) confirmed $90.80,
+// rounding to the already-set $91. No new IRGC mine claim or
+// UKMTO/CENTCOM-confirmed strike is found past Thursday's two-tanker
+// claim (Khasab, Sohar/MT Al Tarf) already logged Dec 25, and no
+// US-Iran deal or confirmed strait reopening is reported over the
+// holiday, so straitClosed stays true and spawn/difficulty/insurance
+// mechanics are unchanged. straits.live logs Day 300 of closure.
 let straitClosed=true,oilPricePerBarrel=91;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4449,6 +4458,8 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 300 of closure since the Feb 28 declaration; no Friday (Dec 25) Brent settle is reported as ICE and NYMEX markets close for the Christmas holiday, so the default cargo price holds at Thursday's confirmed $91", src:"straits.live · Dec 26", color:"blue"},
+  {text:"No new IRGC mine claim or UKMTO/CENTCOM-confirmed strike is found past Thursday's (Dec 24) two-tanker claim near Khasab and Sohar already logged, and no US-Iran deal or confirmed strait reopening is reported over the Christmas holiday, so straitClosed stays true and spawn/difficulty/insurance mechanics are unchanged", src:"UKMTO/CENTCOM · Dec 25-26", color:"amber"},
   {text:"Independent tracker straits.live logs Day 299 of closure since the Feb 28 declaration; Thursday's (Dec 24) Brent settle is now confirmed across wire sources at $90.80, up 15 cents (0.17%) from Wednesday's confirmed $90.65, a second flat session after Wednesday's war-premium unwind; the default cargo price holds at the confirmed $91; WTI settled $80.93, down 0.44%", src:"Reuters/CNBC · Dec 24-25", color:"blue"},
   {text:"Iran's IRGC claims three tankers struck naval mines early Wednesday (Dec 23) in the Strait of Hormuz -- still uncorroborated by CENTCOM, which maintains no ship has ever struck a mine in the strait's internationally recognized traffic lanes, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC/CENTCOM · Dec 23", color:"red"},
   {text:"UKMTO confirms two further Gulf-of-Oman strikes Thursday (Dec 24): a tanker hit 19 nautical miles northeast of Khasab with no casualties, and the Nicaragua-flagged tanker MT Al Tarf struck by an unknown projectile 22 nautical miles north of Sohar with multiple casualties -- India's shipping ministry reports two crew missing and three injured -- both within the existing projectile-strike pattern already modeled, not a new weapon or damage tier", src:"UKMTO/Reuters · Dec 24", color:"red"},
