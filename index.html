@@ -2937,6 +2937,33 @@ const LB_MAX=10;
 // US-Iran deal or confirmed strait reopening is reported over the
 // holiday, so straitClosed stays true and spawn/difficulty/insurance
 // mechanics are unchanged. straits.live logs Day 300 of closure.
+// Dec 27 2026: No Saturday (Dec 26) or Sunday (Dec 27) Brent settle is
+// reported -- a normal weekend market close, not a new holiday --
+// so oilPricePerBarrel holds at Thursday's (Dec 24) confirmed $90.80,
+// rounding to the already-set $91. Iran's IRGC Navy renews its
+// mine-claim tally over the weekend, reporting two more tankers
+// exploded and caught fire west of the strait Saturday, bringing its
+// claimed total to four tankers struck since Friday (Dec 25); the
+// IRGC says the latest two were carrying smuggled oil cargoes via an
+// "unauthorized" route allegedly under US air cover -- the same
+// alleged-air-cover framing already modeled repeatedly since Dec and
+// earlier, still uncorroborated by CENTCOM, within the existing
+// SEVERE-tier unconfirmed mine-claim model already priced into spawn
+// rates, so no new mechanic follows. A Saturday AFP review of roughly
+// 200 tracked attacks on commercial shipping since the Feb 28 closure
+// finds no independently verifiable evidence any vessel has actually
+// struck a naval mine, with analysts attributing the fires instead to
+// missile/drone strikes -- this reinforces, rather than changes, the
+// game's existing unconfirmed-mine-claim modeling, so no mechanic
+// follows. Catching up Trump's Dec 24 Mar-a-Lago remarks: he said the
+// US "controls" Iran's oil and the Strait of Hormuz and the war is
+// headed to a "tremendous victory," warning Tehran it won't be around
+// much longer if it doesn't "behave" -- escalatory rhetoric consistent
+// with the US Navy blockade/control mechanics already modeled, not a
+// new strike or policy, so no new mechanic follows. No US-Iran deal or
+// confirmed strait reopening is reported, so straitClosed stays true
+// and spawn/difficulty/insurance mechanics are unchanged. straits.live
+// logs Day 301 of closure.
 let straitClosed=true,oilPricePerBarrel=91;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
@@ -4458,6 +4485,10 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 301 of closure since the Feb 28 declaration; no Saturday or Sunday (Dec 26-27) Brent settle is reported, a normal weekend market close, so the default cargo price holds at Thursday's confirmed $91", src:"straits.live · Dec 27", color:"blue"},
+  {text:"Iran's IRGC Navy renews its mine-claim tally over the weekend, reporting two more tankers exploded and caught fire west of the strait Saturday (Dec 26), bringing its claimed total to four tankers struck since Friday (Dec 25), with the latest two allegedly carrying smuggled oil cargoes under US air cover -- still uncorroborated by CENTCOM, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC · Dec 26-27", color:"red"},
+  {text:"A Saturday AFP review of roughly 200 tracked attacks on commercial shipping since the Feb 28 closure finds no independently verifiable evidence any vessel has actually struck a naval mine, with maritime-security analysts attributing the fires instead to missile and drone strikes -- reinforcing, not changing, the game's existing unconfirmed-mine-claim modeling", src:"AFP · Dec 26", color:"amber"},
+  {text:"Catching up Trump's Dec 24 Mar-a-Lago remarks: he says the US \"controls\" Iran's oil and the Strait of Hormuz and the war is headed to a \"tremendous victory,\" warning Tehran it won't be around much longer if it doesn't \"behave\" -- escalatory rhetoric consistent with the US Navy blockade/control mechanics already modeled, not a new strike or policy, so no new mechanic follows", src:"CNBC/Republic World · Dec 24-25", color:"amber"},
   {text:"Independent tracker straits.live logs Day 300 of closure since the Feb 28 declaration; no Friday (Dec 25) Brent settle is reported as ICE and NYMEX markets close for the Christmas holiday, so the default cargo price holds at Thursday's confirmed $91", src:"straits.live · Dec 26", color:"blue"},
   {text:"No new IRGC mine claim or UKMTO/CENTCOM-confirmed strike is found past Thursday's (Dec 24) two-tanker claim near Khasab and Sohar already logged, and no US-Iran deal or confirmed strait reopening is reported over the Christmas holiday, so straitClosed stays true and spawn/difficulty/insurance mechanics are unchanged", src:"UKMTO/CENTCOM · Dec 25-26", color:"amber"},
   {text:"Independent tracker straits.live logs Day 299 of closure since the Feb 28 declaration; Thursday's (Dec 24) Brent settle is now confirmed across wire sources at $90.80, up 15 cents (0.17%) from Wednesday's confirmed $90.65, a second flat session after Wednesday's war-premium unwind; the default cargo price holds at the confirmed $91; WTI settled $80.93, down 0.44%", src:"Reuters/CNBC · Dec 24-25", color:"blue"},
