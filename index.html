@@ -2984,7 +2984,31 @@ const LB_MAX=10;
 // blockade -- so straitClosed stays true and spawn/difficulty/
 // insurance mechanics are otherwise unchanged. straits.live logs Day
 // 302 of closure.
-let straitClosed=true,oilPricePerBarrel=91;
+// Dec 29 2026: Monday's (Dec 28) Brent settle is now confirmed across
+// wire sources (Bloomberg/Rigzone) at $90.15, down 65 cents (0.7%)
+// from Thursday's confirmed $90.80, so oilPricePerBarrel eases from
+// $91 to the confirmed $90; WTI settled $79.89. CENTCOM says a US
+// aircraft destroyed an Iranian unmanned sea drone Monday before it
+// could lay mines in the strait -- the same already-modeled
+// mine-interdiction pattern as the Nov 29 strike, with primary
+// transit routes again reported clear, so no new mechanic follows.
+// Iran's IRGC/army renews its mine-claim tally into Tuesday, claiming
+// three more tankers struck naval mines -- one north of Khasab, Oman
+// and two west of the strait -- while the IRGC Navy separately
+// disputes US claims of controlling the strait; UKMTO and CENTCOM
+// report no corroborated strike in the recognized traffic lanes,
+// within the existing SEVERE-tier unconfirmed mine-claim model
+// already priced into spawn rates, so no new mechanic follows. JMIC's
+// Dec 27 advisory separately holds the strait at a SEVERE threat
+// rating and logs 251 cumulative regional maritime incidents since
+// Mar 1, up from 219 as of Dec 13, with six more attacks in the
+// preceding 79 hours -- reinforcing, not changing, the existing
+// attack-tally modeling. No US-Iran deal or confirmed strait
+// reopening is reported -- Tehran continues to condition reopening on
+// an end to US attacks and the naval blockade -- so straitClosed
+// stays true and spawn/difficulty/insurance mechanics are otherwise
+// unchanged. straits.live logs Day 303 of closure.
+let straitClosed=true,oilPricePerBarrel=90;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
 const SESSION_TOKEN = Math.random().toString(36).slice(2) + Date.now().toString(36);
@@ -4505,6 +4529,10 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 303 of closure since the Feb 28 declaration; Monday's (Dec 28) Brent settle is now confirmed across wire sources at $90.15, down 65 cents (0.7%) from Thursday's confirmed $90.80, so the default cargo price eases from $91 to the confirmed $90; WTI settled $79.89", src:"Bloomberg/Rigzone · Dec 28-29", color:"blue"},
+  {text:"CENTCOM says a US aircraft destroyed an Iranian unmanned sea drone Monday (Dec 28) before it could lay mines in the strait -- the same already-modeled mine-interdiction pattern as the Nov 29 strike, with primary transit routes again reported clear, so no new mechanic follows", src:"CENTCOM · Dec 28", color:"red"},
+  {text:"Iran's IRGC/army renews its mine-claim tally into Tuesday, claiming three more tankers struck naval mines -- one north of Khasab, Oman and two west of the strait -- while the IRGC Navy separately disputes US claims of controlling the strait; UKMTO and CENTCOM report no corroborated strike in the recognized traffic lanes, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"IRGC/Asharq Al-Awsat · Dec 29", color:"red"},
+  {text:"JMIC's Dec 27 advisory holds the strait at a SEVERE threat rating and logs 251 cumulative regional maritime incidents since Mar 1, up from 219 as of Dec 13, with six more attacks in the preceding 79 hours -- reinforcing, not changing, the existing attack-tally modeling", src:"JMIC/Gulf News · Dec 27", color:"amber"},
   {text:"Independent tracker straits.live logs Day 302 of closure since the Feb 28 declaration; no Monday (Dec 28) Brent settle is reported yet, so the default cargo price holds at Thursday's confirmed $91", src:"straits.live · Dec 28", color:"blue"},
   {text:"Iran's army renews its mine-claim tally again overnight into Monday, reporting three more tankers struck sea mines and caught fire east of the strait and left unable to proceed -- building on the four-tanker claim (two east, two west) the IRGC and army separately made Sunday for the days since Friday (Dec 25) -- the Joint Maritime Information Center again finds no official corroboration and CENTCOM maintains no vessel has struck a mine in the recognized traffic lanes, within the existing SEVERE-tier unconfirmed mine-claim model already priced into spawn rates, so no new mechanic follows", src:"Anadolu/JMIC · Dec 28", color:"red"},
   {text:"Independent tracker straits.live logs Day 301 of closure since the Feb 28 declaration; no Saturday or Sunday (Dec 26-27) Brent settle is reported, a normal weekend market close, so the default cargo price holds at Thursday's confirmed $91", src:"straits.live · Dec 27", color:"blue"},
