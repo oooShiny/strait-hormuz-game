@@ -3023,7 +3023,31 @@ const LB_MAX=10;
 // US-Iran deal or confirmed strait reopening is reported, so
 // straitClosed stays true and spawn/difficulty/insurance mechanics
 // are otherwise unchanged. straits.live logs Day 304 of closure.
-let straitClosed=true,oilPricePerBarrel=89;
+// Dec 31 2026: Wednesday's (Dec 30) Brent settle is now confirmed
+// across wire sources at $87.03, down $2.34 (2.62%) from Tuesday's
+// confirmed $89.37 -- the drop tracks an unexpected EIA-reported
+// build in US crude stocks (+5M bbl to 428.3M for the week ended Dec
+// 25), not a change in the strait-closure premium -- so
+// oilPricePerBarrel eases from $89 to $87; WTI settled $76.36, down
+// 3.26%. Iran's navy and army escalate their mine-claim tally
+// through the day, claiming four tankers hit mines overnight east of
+// the strait and later raising the count to six and then seven
+// tankers afire -- a new high mine-claim tally, but still within the
+// existing SEVERE-tier unconfirmed mine-claim model already priced
+// into spawn rates, the same pattern as the Dec 19 record 8-tanker
+// Gulf attack day: a record count, not a new weapon, target type, or
+// mechanic. UKMTO separately confirms an unknown-projectile strike on
+// an inbound tanker and a second unidentified-projectile explosion
+// off Iraq's Al Faw -- both already-modeled projectile, not mine,
+// incidents. An AFP review of roughly 200 tracked Gulf attacks again
+// finds no corroborated case of a ship struck by a naval mine, and US
+// Treasury Secretary Bessent calls the IRGC's mine claims a lie --
+// both reinforce, rather than change, the existing mine-claim
+// skepticism already modeled. No US-Iran deal or confirmed strait
+// reopening is reported, so straitClosed stays true and
+// spawn/difficulty/insurance mechanics are otherwise unchanged.
+// straits.live logs Day 305 of closure.
+let straitClosed=true,oilPricePerBarrel=87;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
 const SESSION_TOKEN = Math.random().toString(36).slice(2) + Date.now().toString(36);
@@ -4544,6 +4568,9 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 305 of closure since the Feb 28 declaration; Wednesday's (Dec 30) Brent settle is now confirmed across wire sources at $87.03, down $2.34 (2.62%) from Tuesday's confirmed $89.37, tracking an unexpected EIA-reported build in US crude stocks rather than the strait-closure premium, so the default cargo price eases from $89 to the confirmed $87; WTI settled $76.36, down 3.26%", src:"EIA/The Nation · Dec 30-31", color:"blue"},
+  {text:"Iran's navy and army escalate their mine-claim tally through the day, claiming four tankers hit mines overnight east of the strait and later raising the count to six and then seven tankers afire -- a new high mine-claim tally but the same already-modeled SEVERE-tier unconfirmed mine-claim pattern as the Dec 19 record 8-tanker Gulf attack day, so no new mechanic follows", src:"Iranian state media/TASS · Dec 30", color:"red"},
+  {text:"UKMTO confirms an unknown-projectile strike on an inbound tanker and a second unidentified-projectile explosion off Iraq's Al Faw, while an AFP review of roughly 200 tracked Gulf attacks again finds no corroborated case of a mine strike and US Treasury Secretary Bessent calls the IRGC's mine claims a lie -- both reinforce, not change, the existing projectile-vs-mine and mine-claim-skepticism modeling", src:"UKMTO/AFP/Treasury · Dec 30-31", color:"amber"},
   {text:"Independent tracker straits.live logs Day 304 of closure since the Feb 28 declaration; Tuesday's (Dec 29) Brent settle is now confirmed at $89.37, down 78 cents (0.87%) from Monday's confirmed $90.15 -- prices rose over 1% intraday on the renewed tanker-mine claims off Oman and Iraq before easing back on broader supply-glut pressure -- so the default cargo price eases from $90 to the confirmed $89; WTI settled $78.93, down 1.2%", src:"Bloomberg/The Nation · Dec 29-30", color:"blue"},
   {text:"No materially new mine claim, UKMTO/CENTCOM-confirmed strike, or JMIC rating change is found past Tuesday's three-tanker claim and drone intercept already logged, and no US-Iran deal or confirmed strait reopening is reported, so straitClosed stays true and spawn/difficulty/insurance mechanics are unchanged", src:"UKMTO/CENTCOM · Dec 29-30", color:"amber"},
   {text:"Independent tracker straits.live logs Day 303 of closure since the Feb 28 declaration; Monday's (Dec 28) Brent settle is now confirmed across wire sources at $90.15, down 65 cents (0.7%) from Thursday's confirmed $90.80, so the default cargo price eases from $91 to the confirmed $90; WTI settled $79.89", src:"Bloomberg/Rigzone · Dec 28-29", color:"blue"},
