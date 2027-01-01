@@ -3047,7 +3047,35 @@ const LB_MAX=10;
 // reopening is reported, so straitClosed stays true and
 // spawn/difficulty/insurance mechanics are otherwise unchanged.
 // straits.live logs Day 305 of closure.
-let straitClosed=true,oilPricePerBarrel=87;
+// Jan 1 2027: Thursday's (Dec 31) Brent settle is confirmed by CNBC
+// at $90.33, up 7% on the session (Trading Economics puts the
+// year-end print slightly lower at $90.09, also up roughly 6%), a
+// $3.30 gain over Wednesday's $87.03 confirmed settle already in the
+// game -- so oilPricePerBarrel rises from $87 to $90; WTI settled
+// $80.87, up 5.9%. Brent and WTI both close out 2026 with their
+// largest annual gains since 2021 (+48% and +41% respectively, per
+// CNBC), underscoring how much of the year's price action is the
+// strait-closure premium rather than ordinary supply/demand. Iran's
+// navy and army again escalate their mine-claim tally through New
+// Year's Eve, first claiming seven tankers hit mines east of the
+// strait and later raising the count to nine -- another new high,
+// but still within the existing SEVERE-tier unconfirmed mine-claim
+// model already priced into spawn rates, the same pattern as the Dec
+// 19 and Dec 30 record days; CENTCOM again disputes the claim,
+// saying all primary transit routes were already cleared of mines
+// earlier this year. Separately, NYT/Axios/WSJ report Trump met his
+// national security team to discuss resuming major combat operations
+// against Iran; Trump tells reporters at Mar-a-Lago there's "nothing
+// imminent" but calls Tehran "misbehaving," and Iran's FM Araghchi
+// answers that Iran is "ready for war," calling the strike reports an
+// attempt to undermine diplomacy. Escalated rhetoric on both sides,
+// not a confirmed new strike, mine clearance, deal, or reopening, so
+// straitClosed stays true and spawn/difficulty/insurance mechanics
+// are otherwise unchanged. Oil markets are closed for the New Year's
+// Day holiday -- trading resumes Sunday evening -- so the default
+// cargo price holds at the confirmed $90 print into Jan 1; straits.live
+// logs Day 306 of closure.
+let straitClosed=true,oilPricePerBarrel=90;
     
 const WORKER_URL = "https://hormuz-leaderboard.arbrown83.workers.dev";
 const SESSION_TOKEN = Math.random().toString(36).slice(2) + Date.now().toString(36);
@@ -4568,6 +4596,9 @@ boot();
 
 // ── NEWS FEED ─────────────────────────────────────────────────────────────────
 const HEADLINES = [
+  {text:"Independent tracker straits.live logs Day 306 of closure since the Feb 28 declaration; Thursday's (Dec 31) Brent settle is confirmed by CNBC at $90.33, up 7% on the session and a $3.30 gain over Wednesday's confirmed $87.03, so the default cargo price rises from $87 to $90; WTI settled $80.87, up 5.9% -- both benchmarks close out 2026 with their largest annual gains since 2021. Oil markets are closed for the New Year's Day holiday, so this print holds into Jan 1", src:"CNBC/Trading Economics · Dec 31-Jan 1", color:"blue"},
+  {text:"Iran's navy and army escalate their mine-claim tally through New Year's Eve, first claiming seven tankers hit mines east of the strait and later raising the count to nine -- another new high, but the same already-modeled SEVERE-tier unconfirmed mine-claim pattern as the Dec 19 and Dec 30 record days, so no new mechanic follows", src:"Iranian state media/Xinhua · Dec 31", color:"red"},
+  {text:"CENTCOM again disputes Iran's mine-claim tally, saying all primary transit routes were already cleared of mines earlier this year; separately, NYT/Axios/WSJ report Trump met his national security team on resuming major strikes on Iran -- he tells reporters there's \"nothing imminent\" but Tehran is \"misbehaving,\" and Iran's FM Araghchi answers Iran is \"ready for war\" -- rhetoric on both sides, not a confirmed strike, deal, or reopening", src:"CENTCOM/Bloomberg/ABC News · Dec 31-Jan 1", color:"amber"},
   {text:"Independent tracker straits.live logs Day 305 of closure since the Feb 28 declaration; Wednesday's (Dec 30) Brent settle is now confirmed across wire sources at $87.03, down $2.34 (2.62%) from Tuesday's confirmed $89.37, tracking an unexpected EIA-reported build in US crude stocks rather than the strait-closure premium, so the default cargo price eases from $89 to the confirmed $87; WTI settled $76.36, down 3.26%", src:"EIA/The Nation · Dec 30-31", color:"blue"},
   {text:"Iran's navy and army escalate their mine-claim tally through the day, claiming four tankers hit mines overnight east of the strait and later raising the count to six and then seven tankers afire -- a new high mine-claim tally but the same already-modeled SEVERE-tier unconfirmed mine-claim pattern as the Dec 19 record 8-tanker Gulf attack day, so no new mechanic follows", src:"Iranian state media/TASS · Dec 30", color:"red"},
   {text:"UKMTO confirms an unknown-projectile strike on an inbound tanker and a second unidentified-projectile explosion off Iraq's Al Faw, while an AFP review of roughly 200 tracked Gulf attacks again finds no corroborated case of a mine strike and US Treasury Secretary Bessent calls the IRGC's mine claims a lie -- both reinforce, not change, the existing projectile-vs-mine and mine-claim-skepticism modeling", src:"UKMTO/AFP/Treasury · Dec 30-31", color:"amber"},
